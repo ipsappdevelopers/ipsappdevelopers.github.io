@@ -161,3 +161,5 @@ xandr.com, 17779, RESELLER
 xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
+facebook.com, 1715750669014193, DIRECT, c3e20eee3f780d68
+facebook.com, 2594336161058567, DIRECT, c3e20eee3f780d68
